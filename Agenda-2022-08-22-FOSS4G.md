@@ -2,7 +2,7 @@
 
 Date/time/Location: [2022-08-22, 14:00–18:00 (Europe/Rome), 204](https://talks.osgeo.org/foss4g-2022-workshops/talk/RBJPRF)
 
-- 13:30: team to meet to ensure no technical issues
+- 13:30: team to convene to setup and ensure no technical issues
 - **14:00: start, welcome, workshop team introductions, schedule**
 - 14:10
   - introduction (@tomkralidis)
