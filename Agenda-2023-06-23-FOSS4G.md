@@ -6,8 +6,8 @@ Date/time/Location: [2023-06-27, 10:00-14:00 (Europe/Tirane), Room 9](https://ta
 - **10:00: start, welcome, workshop team introductions, schedule**
 - 10:10
   - introduction (@tomkralidis)
-  - workshop environment setup (@justb4 / @PascalLike)
-  - standards and building blocks (@doublebyte1 @tomkralidis)
+  - workshop environment setup (@justb4 / TBD)
+  - standards and building blocks (@kalxas @tomkralidis)
 - **11:10: 10 minute break**
 - 11:20
   - data publishing
@@ -17,7 +17,7 @@ Date/time/Location: [2023-06-27, 10:00-14:00 (Europe/Tirane), Room 9](https://ta
 - **12:35: 10 minute break**
 - 12:45
   - vector tiles (@doublebyte1 @francbartoli)
-  - metadata (@PascalLike @tomkralidis)
+  - metadata (@kalxas @pvgenuchten @tomkralidis)
   - EDR (@tomkralidis @justb4)
   - conclusion (@tomkralidis)
 - **14:00: close**
