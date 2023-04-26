@@ -1,6 +1,6 @@
 # Agenda (time zone is in CEST):
 
-Date/time/Location: [2023-06-27, 10:00-14:00 (Europe/Tirane), Room 9](https://talks.osgeo.org/foss4g-2023-workshop/talk/U7JEEF)
+Date/time/Location: [2023-06-27, 9:00-13:00 (Europe/Tirane), Room 9](https://talks.osgeo.org/foss4g-2023-workshop/talk/U7JEEF)
 
 - 8:30: team to convene to setup and ensure no technical issues
 - **9:00: start, welcome, workshop team introductions, schedule**
