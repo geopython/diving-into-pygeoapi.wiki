@@ -11,9 +11,9 @@ Date/time/Location: [2022-08-22, 14:00–18:00 (Europe/Rome), 204](https://talks
 - **15:10: 10 minute break**
 - 15:20
   - data publishing
-  - your first dataset (@pvgenuchten @just)
-  - vector data (OGR, ArcGIS, ES): (@justb4 @pvgenuchten)
-  - raster data (COG, GeoTIFF, GRIB2, NetCDF): (@francbartoli @kalxas)
+    - your first dataset (@pvgenuchten @just)
+    - vector data (OGR, ArcGIS, ES): (@justb4 @pvgenuchten)
+    - raster data (COG, GeoTIFF, GRIB2, NetCDF): (@francbartoli @kalxas)
 - **16:35: 10 minute break**
 - 16:45
   - vector tiles (@doublebyte1 @francbartoli)
