@@ -10,7 +10,7 @@ Date/time/Location: [2023-06-27, 9:00-13:00 (Europe/Tirane), Room 9](https://tal
   - standards and building blocks (@kalxas @tomkralidis)
 - **11:10: 10 minute break**
 - 10:20
-  - data publishing (@tomkralidis)
+  - data publishing
     - your first dataset (@pvgenuchten @justb4)
     - vector data (OGR, ArcGIS, ES) (@justb4 @francbartoli)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@francbartoli @kalxas)
