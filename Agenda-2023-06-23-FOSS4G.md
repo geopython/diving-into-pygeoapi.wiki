@@ -18,7 +18,7 @@ Date/time/Location: [2023-06-27, 9:00-13:00 (Europe/Tirane), Room 9](https://tal
 - 11:45
   - vector tiles (@francbartoli @justb4)
   - maps (@tomkralidis @pvgenuchten)
-  - environmental data retrieval (@tomkralidis @justb4) (**optional as time permits**)
   - metadata (@kalxas @pvgenuchten @tomkralidis)
+  - environmental data retrieval (@tomkralidis @justb4) (**optional as time permits**)
   - conclusion (@tomkralidis)
 - **13:00: close**
