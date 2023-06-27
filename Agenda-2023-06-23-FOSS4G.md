@@ -8,7 +8,7 @@ Date/time/Location: [2023-06-27, 9:00-13:00 (Europe/Tirane), Room 9](https://tal
   - introduction (@tomkralidis)
   - workshop environment setup (@justb4 @pvgenuchten)
   - standards and building blocks (@kalxas @tomkralidis)
-- **11:10: 10 minute break**
+- **10:10: 10 minute break**
 - 10:20
   - data publishing
     - your first dataset (@pvgenuchten @justb4)
