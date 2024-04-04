@@ -11,7 +11,7 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 9](https://ta
 - **10:10: 10 minute break**
 - 10:20
   - data publishing
-    - your first dataset (TBD)
+    - your first dataset (TBD @justb4)
     - vector data (OGR, ArcGIS, ES) (@justb4 TBD)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (TBD)
 - **11:35: 10 minute break**
