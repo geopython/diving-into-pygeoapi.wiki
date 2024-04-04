@@ -6,13 +6,13 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 9](https://ta
 - **9:00: start, welcome, workshop team introductions, schedule**
 - 9:10
   - introduction (@tomkralidis)
-  - workshop environment setup (TBD)
+  - workshop environment setup  (@justb4 TBD)
   - standards and building blocks (@tomkralidis @doublebyte1)
 - **10:10: 10 minute break**
 - 10:20
   - data publishing
     - your first dataset (TBD)
-    - vector data (OGR, ArcGIS, ES) (TBD)
+    - vector data (OGR, ArcGIS, ES) (@justb4 TBD)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (TBD)
 - **11:35: 10 minute break**
 - 11:45
