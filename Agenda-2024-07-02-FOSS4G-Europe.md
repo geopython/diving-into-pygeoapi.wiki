@@ -6,7 +6,7 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 9](https://ta
 - **9:00: start, welcome, workshop team introductions, schedule**
 - 9:10
   - introduction (@tomkralidis)
-  - workshop environment setup  (@justb4 TBD)
+  - workshop environment setup  (@justb4 @doublebyte1)
   - standards and building blocks (@tomkralidis @doublebyte1)
 - **10:10: 10 minute break**
 - 10:20
