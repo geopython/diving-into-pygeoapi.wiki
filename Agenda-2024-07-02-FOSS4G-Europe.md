@@ -7,7 +7,7 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 9](https://ta
 - 9:10
   - introduction (@tomkralidis)
   - workshop environment setup  (@justb4 @doublebyte1)
-  - standards and building blocks (@tomkralidis @doublebyte1)
+  - standards and building blocks (@doublebyte1 @tomkralidis)
 - **10:10: 10 minute break**
 - 10:20
   - data publishing
