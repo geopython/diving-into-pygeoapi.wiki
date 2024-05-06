@@ -16,8 +16,8 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 9](https://ta
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@krishnaglodha @justb4)
 - **11:35: 10 minute break**
 - 11:45
-  - tiles (@doublebyte1 )
-  - maps (TBD @justb4)
+  - tiles (@doublebyte1)
+  - maps (@pvgenuchten @justb4)
   - metadata (@tomkralidis @doublebyte1)
   - environmental data retrieval (@krishnaglodha) (**optional as time permits**)
   - processes (@krishnaglodha) (**optional as time permits**)
