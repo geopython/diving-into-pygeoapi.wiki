@@ -2,6 +2,8 @@
 
 Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 9](https://talks.osgeo.org/foss4g-europe-2024-workshops/talk/FEZSAC)
 
+> Note: first name of section is lead
+
 - 8:30: team to convene to setup and ensure no technical issues
 - **9:00: start, welcome, workshop team introductions, schedule**
 - 9:10
