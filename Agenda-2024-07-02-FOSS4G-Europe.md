@@ -1,6 +1,6 @@
 # Agenda (time zone is in EEST):
 
-Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 9](https://talks.osgeo.org/foss4g-europe-2024-workshops/talk/FEZSAC)
+Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 246](https://talks.osgeo.org/foss4g-europe-2024-workshops/talk/FEZSAC)
 
 > Note: first name of section is lead
 
