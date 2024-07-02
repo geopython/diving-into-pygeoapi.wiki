@@ -12,10 +12,10 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 246](https://
   - standards and building blocks (@doublebyte1 @tomkralidis)
   - data publishing
     - your first dataset (@doublebyte1 @justb4)
-    - vector data (OGR, ArcGIS, ES) (@justb4 @doublebyte1)
 - **10:45 20 minute break**
 - 11:05
-  - data publishing (cont.)
+  - data publishing continued
+    - vector data (OGR, ArcGIS, ES) (@justb4 @doublebyte1)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@krishnaglodha @justb4)
     - tiles (@doublebyte1 @pvgenuchten) - updated
     - maps (@pvgenuchten @justb4)
