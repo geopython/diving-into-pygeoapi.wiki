@@ -17,7 +17,7 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 246](https://
   - data publishing continued
     - vector data (OGR, ArcGIS, ES) (@justb4 @doublebyte1)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@krishnaglodha @justb4)
-    - tiles (@doublebyte1 @pvgenuchten) - updated
+    - tiles (@doublebyte1 @pvgenuchten)
     - maps (@pvgenuchten @justb4)
     - metadata (@tomkralidis @doublebyte1)
     - environmental data retrieval (@krishnaglodha) (**optional as time permits**)
