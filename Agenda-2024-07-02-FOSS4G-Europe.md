@@ -10,18 +10,17 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 246](https://
   - introduction (@tomkralidis)
   - workshop environment setup  (@justb4 @doublebyte1)
   - standards and building blocks (@doublebyte1 @tomkralidis)
-- **10:10: 10 minute break**
-- 10:20
   - data publishing
     - your first dataset (@doublebyte1 @justb4)
     - vector data (OGR, ArcGIS, ES) (@justb4 @doublebyte1)
+- **10:45 20min break**
+- 11:05
+  - data publishing (cont.)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@krishnaglodha @justb4)
-- **11:35: 10 minute break**
-- 11:45
-  - tiles (@doublebyte1 @pvgenuchten) - updated
-  - maps (@pvgenuchten @justb4)
-  - metadata (@tomkralidis @doublebyte1)
-  - environmental data retrieval (@krishnaglodha) (**optional as time permits**)
-  - processes (@krishnaglodha) (**optional as time permits**)
+    - tiles (@doublebyte1 @pvgenuchten) - updated
+    - maps (@pvgenuchten @justb4)
+    - metadata (@tomkralidis @doublebyte1)
+    - environmental data retrieval (@krishnaglodha) (**optional as time permits**)
+    - processes (@krishnaglodha) (**optional as time permits**)
   - conclusion (@tomkralidis)
 - **13:00: close**
