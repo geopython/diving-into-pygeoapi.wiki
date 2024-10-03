@@ -19,8 +19,8 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 246](https://
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@tomkralidis @PascalLike)
     - tiles (@doublebyte1 @PascalLike)
     - maps (@tomkralidis @doublebyte1)
-    - metadata (@PascalLike @tomkralidis @doublebyte1)
-    - environmental data retrieval (@webb-ben) (**optional as time permits**)
+    - metadata (@PascalLike @doublebyte1)
+    - environmental data retrieval (@webb-ben @tomkralidis) (**optional as time permits**)
     - processes (@webb-ben) (**optional as time permits**)
   - conclusion (@tomkralidis)
 - **13:00: close**
