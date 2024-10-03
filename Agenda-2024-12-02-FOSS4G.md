@@ -8,7 +8,7 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 246](https://
 - **9:00: start, welcome, workshop team introductions, schedule**
 - 9:10
   - introduction (@tomkralidis)
-  - workshop environment setup  (@PascalLike @tomkralidis @doublebyte1)
+  - workshop environment setup  (@PascalLike @webb-ben)
   - standards and building blocks (@doublebyte1 @tomkralidis)
   - data publishing
     - your first dataset (@doublebyte1 @webb-ben)
