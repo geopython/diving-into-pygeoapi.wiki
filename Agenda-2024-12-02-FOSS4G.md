@@ -11,7 +11,7 @@ Date/time/Location: [2024-07-02, 9:00-13:00 (Europe/Tallinn), Room 246](https://
   - workshop environment setup  (@PascalLike @webb-ben)
   - standards and building blocks (@doublebyte1 @tomkralidis)
   - data publishing
-    - your first dataset (@doublebyte1 @webb-ben)
+    - your first dataset (@webb-ben @doublebyte1)
 - **10:45 20 minute break**
 - 11:05
   - data publishing continued
