@@ -1,5 +1,3 @@
-# Agenda (time zone is in EEST):
-
 Date/time/Location: TBD
 
 > Note: first name of section is lead
