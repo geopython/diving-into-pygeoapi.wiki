@@ -23,7 +23,7 @@ Date/time/Location: [2024-12-03, 09:00–13:00 (America/Belém), Room Ver-o-Peso
   - conclusion (@tomkralidis)
 - **13:00: close**
 
-# Note to partipants (sent 7 days before, after release tag)
+# Note to participants (sent 7 days before, after release tag)
 
 Dear Diving into pygeoapi workshop participant:
 
