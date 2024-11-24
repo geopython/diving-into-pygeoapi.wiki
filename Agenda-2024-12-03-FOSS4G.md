@@ -38,7 +38,9 @@ The core requirement is to have Docker and Docker Compose installed on the syste
 In the interest of time, and to save bandwidth, please ensure the following are complete before the workshop:
 
 - download Docker and Docker Compose
-- download the workshop zipfile from https://github.com/geopython/diving-into-pygeoapi/releases/tag/1.5.0 .  One you have the workshop downloaded, ensure you have the required Docker images pulled to your system:
+- download the workshop zipfile from https://github.com/geopython/diving-into-pygeoapi/releases/tag/1.5.0 .
+
+Once you have the workshop downloaded, ensure you have the required Docker images pulled to your system:
 
 ```bash
 cd workshop/exercises
