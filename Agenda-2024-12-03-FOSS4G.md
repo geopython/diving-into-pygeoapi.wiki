@@ -40,8 +40,10 @@ In the interest of time, and to save bandwidth, please ensure the following are 
 - download Docker and Docker Compose
 - download the workshop zipfile from https://github.com/geopython/diving-into-pygeoapi/releases/tag/1.5.0 .  One you have the workshop downloaded, ensure you have the required Docker images pulled to your system:
 
+```bash
 cd workshop/exercises
 docker compose pull
+```
 
 Thank you and see you at the workshop!
 
