@@ -1,4 +1,4 @@
-Date/time/Location: [2024-12-03, 09:00–13:00 (America/Belém), Room Ver-o-Peso](https://talks.osgeo.org/foss4g-2024-workshop/talk/3FQXH7)
+Date/time/Location: [2024-12-03, 09:00–13:00 (America/Belém), Room Guajará](https://talks.osgeo.org/foss4g-2024-workshop/talk/3FQXH7)
 
 > Note: first name of section is lead
 
