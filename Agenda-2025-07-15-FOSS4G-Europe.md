@@ -1,6 +1,6 @@
 # Agenda (time zone is in CEST):
 
-Date/time/Location: [2025-07-15, 14:00-18:00 (Europe/Sarajevo), Room PA02](https://talks.osgeo.org/foss4g-europe-2025-workshops/talk/JJW7WL)
+Date/time/location: [2025-07-15, 14:00-18:00 (Europe/Sarajevo), Room PA02](https://talks.osgeo.org/foss4g-europe-2025-workshops/talk/JJW7WL)
 
 > Note: first name of section is lead
 
