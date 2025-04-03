@@ -28,6 +28,7 @@ Date/time/location: [2025-07-15, 14:00-18:00 (Europe/Sarajevo), Room PA02](https
 ## Team
 
 - Tom
+- Just
 - Paul
 - Luís
 - Seth
