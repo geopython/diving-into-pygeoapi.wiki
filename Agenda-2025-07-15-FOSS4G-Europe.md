@@ -24,3 +24,10 @@ Date/time/location: [2025-07-15, 14:00-18:00 (Europe/Sarajevo), Room PA02](https
     - processes (TBD) (**optional as time permits**)
   - conclusion (TBD)
 - **18:00: close**
+
+## Team
+
+- Tom
+- Paul
+- Luís
+- Seth
