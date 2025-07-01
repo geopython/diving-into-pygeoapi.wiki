@@ -8,20 +8,20 @@ Date/time/location: [2025-07-15, 14:00-18:00 (Europe/Sarajevo), Room PA02](https
 - **14:00: start, welcome, workshop team introductions, schedule**
 - 14:10
   - introduction (@tomkralidis)
-  - workshop environment setup  (TBD)
-  - standards and building blocks (@tomkralidis)
+  - workshop environment setup (@justb4 all)
+  - standards and building blocks (@tomkralidis @pvgenuchten)
   - data publishing
-    - your first dataset (TBD)
+    - your first dataset (@justb4 @pvgenuchten)
 - **15:45 20 minute break**
 - 16:05
   - data publishing continued
-    - vector data (OGR, ArcGIS, ES) (TBD)
+    - vector data (OGR, ArcGIS, ES) (@justb4 @tomkralidis)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@tomkralidis)
-    - tiles (TBD)
-    - maps (TBD)
+    - tiles (@pvgenuchten @justb4)
+    - maps (@pvgenuchten @tomkralidis)
     - metadata (@tomkralidis @pvgenuchten)
-    - environmental data retrieval (TBD) (**optional as time permits**)
-    - processes (TBD) (**optional as time permits**)
+    - environmental data retrieval (@tomkralidis) (**optional as time permits**)
+    - processes (@tomkralidis) (**optional as time permits**)
   - conclusion (@tomkralidis)
 - **18:00: close**
 
