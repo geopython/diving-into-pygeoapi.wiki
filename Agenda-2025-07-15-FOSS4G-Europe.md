@@ -9,17 +9,17 @@ Date/time/location: [2025-07-15, 14:00-18:00 (Europe/Sarajevo), Room PA02](https
 - 14:10
   - introduction (@tomkralidis)
   - workshop environment setup (@justb4 all)
-  - standards and building blocks (@tomkralidis @pvgenuchten)
+  - standards and building blocks (@tomkralidis)
   - data publishing
-    - your first dataset (@justb4 @pvgenuchten)
+    - your first dataset (@justb4)
 - **15:45 20 minute break**
 - 16:05
   - data publishing continued
     - vector data (OGR, ArcGIS, ES) (@justb4 @tomkralidis)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@tomkralidis)
-    - tiles (@pvgenuchten @justb4)
-    - maps (@pvgenuchten @tomkralidis)
-    - metadata (@tomkralidis @pvgenuchten)
+    - tiles (@justb4)
+    - maps (@tomkralidis)
+    - metadata (@tomkralidis)
     - environmental data retrieval (@tomkralidis) (**optional as time permits**)
     - processes (@tomkralidis) (**optional as time permits**)
   - conclusion (@tomkralidis)
@@ -29,7 +29,6 @@ Date/time/location: [2025-07-15, 14:00-18:00 (Europe/Sarajevo), Room PA02](https
 
 - Tom
 - Just
-- Paul
 - Luís
 - Seth
 
