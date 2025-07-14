@@ -17,8 +17,8 @@ Date/time/location: [2025-07-15, 14:00-18:00 (Europe/Sarajevo), Room PA02](https
   - data publishing continued
     - vector data (OGR, ArcGIS, ES) (@justb4 @tomkralidis)
     - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@tomkralidis)
+    - maps (@geographika)
     - tiles (@justb4)
-    - maps (@tomkralidis)
     - metadata (@tomkralidis)
     - environmental data retrieval (@tomkralidis) (**optional as time permits**)
     - processes (@tomkralidis) (**optional as time permits**)
