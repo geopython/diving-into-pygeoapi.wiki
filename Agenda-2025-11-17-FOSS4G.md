@@ -6,17 +6,17 @@ Date/time/location: [2025-11-17, 9:00-12:00 (Pacific/Auckland), Room WF610](http
 - **9:00: start, welcome, workshop team introductions, schedule**
 - 9:10
   - introduction (@tomkralidis)
-  - workshop environment setup (TBD)
+  - workshop environment setup (@tomkralidis)
   - standards and building blocks (@tomkralidis)
   - data publishing
-    - your first dataset (TBD)
+    - your first dataset (@krishnaglodha)
 - **10:45 15 minute break**
 - 11:00
   - data publishing continued
-    - vector data (OGR, ArcGIS, ES) (TBD)
-    - raster data (COG, GeoTIFF, GRIB2, NetCDF) (TBD)
-    - maps (TBD)
-    - tiles (TBD)
+    - vector data (OGR, ArcGIS, ES) (@krishnaglodha)
+    - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@krishnaglodha)
+    - maps (@tomkralidis)
+    - tiles (@krishnaglodha)
     - metadata (@tomkralidis)
     - environmental data retrieval (@tomkralidis) (**optional as time permits**)
     - processes (@tomkralidis) (**optional as time permits**)
