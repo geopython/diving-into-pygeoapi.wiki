@@ -1,6 +1,6 @@
 # Agenda (time zone is in NZST):
 
-Date/time/location: [2025-11-17, 9:00-12:00 (Pacific/Auckland), Room WF610](https://talks.osgeo.org/foss4g-2025/talk/83XWUZ)
+Date/time/location: [2025-11-17, 9:00-12:30 (Pacific/Auckland), Room WF610](https://talks.osgeo.org/foss4g-2025/talk/83XWUZ)
 
 - 8:30: team to convene to setup and ensure no technical issues
 - **9:00: start, welcome, workshop team introductions, schedule**
@@ -10,7 +10,7 @@ Date/time/location: [2025-11-17, 9:00-12:00 (Pacific/Auckland), Room WF610](http
   - standards and building blocks (@tomkralidis)
   - data publishing
     - your first dataset (@krishnaglodha)
-- **10:45 15 minute break**
+- **10:30 30 minute break**
 - 11:00
   - data publishing continued
     - vector data (OGR, ArcGIS, ES) (@krishnaglodha)
@@ -21,7 +21,7 @@ Date/time/location: [2025-11-17, 9:00-12:00 (Pacific/Auckland), Room WF610](http
     - environmental data retrieval (@tomkralidis) (**optional as time permits**)
     - processes (@tomkralidis) (**optional as time permits**)
   - conclusion (@tomkralidis)
-- **12:00: close**
+- **12:30: close**
 
 ## Team
 
