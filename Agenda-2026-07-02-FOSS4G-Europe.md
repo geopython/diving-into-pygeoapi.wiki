@@ -7,22 +7,22 @@ Date/time/location: [2026-07-02, 14:00-18:00 (Europe/Bucharest), Room A12](https
 - 13:30: team to convene to setup and ensure no technical issues
 - **14:00: start, welcome, workshop team introductions, schedule**
 - 14:10
-  - introduction (@tomkralidis)
-  - workshop environment setup (@justb4 all)
-  - standards and building blocks (@tomkralidis @pvgenuchten)
+  - introduction: @tomkralidis
+  - workshop environment setup: TBD
+  - standards and building blocks: @tomkralidis
   - data publishing
-    - your first dataset (@justb4 @pvgenuchten)
+    - your first dataset: TBD
 - **15:45 20 minute break**
 - 16:05
   - data publishing continued
-    - vector data (OGR, ArcGIS, ES) (@justb4 @tomkralidis)
-    - raster data (COG, GeoTIFF, GRIB2, NetCDF) (@ldesousa @tomkralidis)
-    - maps (@pvgenuchten @geographika)
-    - tiles (@justb4 @pvgenuchten)
-    - metadata (@tomkralidis @pvgenuchten)
-    - environmental data retrieval (@tomkralidis) (**optional as time permits**)
-    - processes (@tomkralidis) (**optional as time permits**)
-  - conclusion (@tomkralidis)
+    - vector data (OGR, ArcGIS, ES): TBD
+    - raster data (COG, GeoTIFF, GRIB2, NetCDF): TBD
+    - maps TBD
+    - tiles: TBD
+    - metadata: TBD
+    - environmental data retrieval: @tomkralidis (**optional as time permits**)
+    - processes: @tomkralidis (**optional as time permits**)
+  - conclusion @tomkralidis
 - **18:00: close**
 
 ## Team
