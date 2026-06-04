@@ -17,9 +17,9 @@ Date/time/location: [2026-07-02, 14:00-18:00 (Europe/Bucharest), Room A12](https
   - data publishing continued
     - vector data (OGR, ArcGIS, ES): TBD
     - raster data (COG, GeoTIFF, GRIB2, NetCDF): @pvgenuchten
-    - maps TBD
+    - maps @tomkralidis
     - tiles: TBD
-    - metadata: TBD
+    - metadata: @tomkralidis
     - environmental data retrieval: @tomkralidis (**optional as time permits**)
     - processes: @tomkralidis (**optional as time permits**)
   - conclusion @tomkralidis
