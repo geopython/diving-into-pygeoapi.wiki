@@ -8,17 +8,17 @@ Date/time/location: [2026-07-02, 14:00-18:00 (Europe/Bucharest), Room A12](https
 - **14:00: start, welcome, workshop team introductions, schedule**
 - 14:10
   - introduction: @tomkralidis
-  - workshop environment setup: TBD
+  - workshop environment setup: @justb4
   - standards and building blocks: @tomkralidis
   - data publishing
     - your first dataset: @pvgenuchten
 - **15:45 20 minute break**
 - 16:05
   - data publishing continued
-    - vector data (OGR, ArcGIS, ES): TBD
+    - vector data (OGR, ArcGIS, ES): @justb4
     - raster data (COG, GeoTIFF, GRIB2, NetCDF): @pvgenuchten
     - maps @tomkralidis
-    - tiles: TBD
+    - tiles: @justb4
     - metadata: @tomkralidis
     - environmental data retrieval: @tomkralidis (**optional as time permits**)
     - processes: @tomkralidis (**optional as time permits**)
