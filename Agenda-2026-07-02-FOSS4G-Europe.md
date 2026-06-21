@@ -30,7 +30,6 @@ Date/time/location: [2026-07-02, 14:00-18:00 (Europe/Bucharest), Room A12](https
 - Tom
 - Just
 - Paul
-- TBD
 
 # Note to participants (sent 7 days before, after release tag)
 
