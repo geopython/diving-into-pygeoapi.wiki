@@ -54,6 +54,8 @@ cd workshop/exercises
 docker compose pull
 ```
 
+Note that you can also use GitHub Codespaces as an alternative option.  More information on GitHub Codespaces can be found at https://github.com/geopython/diving-into-pygeoapi#running-from-github-codespaces
+
 Thank you and see you at the workshop!
 
 Diving into pygeoapi workshop team FOSS4G 2026
