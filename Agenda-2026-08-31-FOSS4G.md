@@ -1,4 +1,4 @@
-Date/time/location: [2026-08-31, 14:00-18:00 (Asia/Tokyo), Room 703](https://talks.osgeo.org/foss4g-2026-workshop/me/submissions/QT3JPM)
+Date/time/location: [2026-08-31, 14:00-17:00 (Asia/Tokyo), Room 703](https://talks.osgeo.org/foss4g-2026-workshop/me/submissions/QT3JPM)
 
 > Note: first name of section is lead
 
