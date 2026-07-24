@@ -27,7 +27,9 @@ Date/time/location: [2026-08-31, 14:00-18:00 (Asia/Tokyo), Room 703](https://tal
 
 - Tom
 - Joana
-- Luis
+- Luis C
+- Luís S
+- Jorge
 - Ben
 
 # Note to participants (sent 7 days before, after release tag)
