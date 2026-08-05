@@ -36,7 +36,7 @@ Date/time/location: [2026-08-31, 14:00-17:00 (Asia/Tokyo), Room 703](https://tal
 
 Dear Diving into pygeoapi workshop participant:
 
-Please consult the workshop documentation at https://dive.pygeoapi.io, and ensure you are setup accordingly (https://dive.pygeoapi.io/setup) prior to attending the workshop.  You are also invited to take part in the [pre-workshop survey](https://sn80uo0zmbg.typeform.com/to/rTG4yqOg) in order for us to have a better idea of your background and workshop goals.
+Please consult the workshop documentation at https://dive.pygeoapi.io, and ensure you are setup accordingly (https://dive.pygeoapi.io/setup) prior to attending the workshop.  You are also invited to take part in the pre-workshop survey at https://sn80uo0zmbg.typeform.com/to/rTG4yqOg in order for us to have a better idea of your background and workshop goals.
 
 A Gitter channel exists at https://gitter.im/geopython/diving-into-pygeoapi for discussion and live support from the developers of the workshop.
 
