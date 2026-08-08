@@ -6,10 +6,10 @@ Date/time/location: [2026-08-31, 14:00-17:00 (Asia/Tokyo), Room 703](https://tal
 - 14:00
   - start, welcome, workshop team introductions, schedule
   - introduction: @tomkralidis
-  - workshop environment setup: TBD
+  - workshop environment setup: @pascallike
   - standards and building blocks: @doublebyte1 / @tomkralidis
   - data publishing
-    - your first dataset: TBD
+    - your first dataset: @pascallike
 - **15:15 15 minute break**
 - 15:30
   - data publishing continued
