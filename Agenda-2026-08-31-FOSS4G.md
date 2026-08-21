@@ -6,10 +6,10 @@ Date/time/location: [2026-08-31, 14:00-17:00 (Asia/Tokyo), Room 703](https://tal
 - 14:00
   - start, welcome, workshop team introductions, schedule
   - introduction: @tomkralidis
-  - workshop environment setup: @pascallike
+  - workshop environment setup: @pascallike / Luis Calisto
   - standards and building blocks: @doublebyte1 / @tomkralidis
   - data publishing
-    - your first dataset: @pascallike
+    - your first dataset: @pascallike / Luis Calisto
 - **15:15 15 minute break**
 - 15:30
   - data publishing continued
@@ -17,7 +17,7 @@ Date/time/location: [2026-08-31, 14:00-17:00 (Asia/Tokyo), Room 703](https://tal
     - raster data (COG, GeoTIFF, GRIB2, NetCDF): @tomkralidis
     - maps @doublebyte1, @webb-ben
     - tiles: @doublebyte1, @webb-ben
-    - metadata: @tomkralidis
+    - metadata: @tomkralidis, @pascallike, Luis Calisto
     - environmental data retrieval: @tomkralidis (**optional as time permits**)
     - ~processes: @tomkralidis (**optional as time permits**)~
   - conclusion @tomkralidis
