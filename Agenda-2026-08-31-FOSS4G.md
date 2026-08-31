@@ -10,8 +10,8 @@ Date/time/location: [2026-08-31, 14:00-17:00 (Asia/Tokyo), Room 703](https://tal
   - standards and building blocks: @doublebyte1 / @tomkralidis
   - data publishing
     - your first dataset: @pascallike / @lcalisto
-- **15:15 15 minute break**
-- 15:30
+- **15:30 15 minute break**
+- 15:45
   - data publishing continued
     - vector data (OGR): ~@webb-ben~ @lcalisto
     - raster data (COG, GeoTIFF, GRIB2, NetCDF): @tomkralidis
