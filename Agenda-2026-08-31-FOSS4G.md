@@ -13,7 +13,7 @@ Date/time/location: [2026-08-31, 14:00-17:00 (Asia/Tokyo), Room 703](https://tal
 - **15:15 15 minute break**
 - 15:30
   - data publishing continued
-    - vector data (OGR, ArcGIS, ES): ~@webb-ben~
+    - vector data (OGR, ArcGIS, ES): ~@webb-ben~ @lcalisto
     - raster data (COG, GeoTIFF, GRIB2, NetCDF): @tomkralidis
     - maps @doublebyte1, ~@webb-ben~
     - tiles: @doublebyte1, ~@webb-ben~
